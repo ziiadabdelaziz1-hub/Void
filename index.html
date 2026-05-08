@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VOID — Cinematic AI Commercial Studio</title>
+  <meta name="description" content="VOID is a futuristic AI commercial studio crafting cinematic visuals, product campaigns, and luxury brand worlds.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ═══ LOADING SCREEN ═══ -->
+  <div id="loader">
+    <div class="loader-wordmark">VOID</div>
+    <div class="loader-line"><span></span></div>
+  </div>
+
+  <!-- ═══ FILM GRAIN OVERLAY ═══ -->
+  <svg style="position:absolute;width:0;height:0">
+    <filter id="noise-filter">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </svg>
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- ═══ CUSTOM CURSOR ═══ -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- ═══ NAVIGATION ═══ -->
+  <nav id="nav">
+    <a href="#" class="nav-logo" id="nav-logo" aria-label="VOID">
+      <svg class="nav-monogram" width="36" height="36" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="42" stroke="var(--ice)" stroke-width="5" style="filter: drop-shadow(0 0 6px var(--ice));" />
+        <path d="M30 32 L46 68 L54 68 L70 32 L60 32 L50 56 L40 32 Z" fill="white" />
+      </svg>
+    </a>
+    <div class="nav-links">
+      <button id="lang-switch" class="nav-link" style="font-family: var(--font-display); font-size: 0.8rem; cursor: pointer; padding: 0.5rem;">عربي</button>
+      <a href="#work" class="nav-link" id="nav-work">Work</a>
+      <a href="#systems" class="nav-link" id="nav-systems">Systems</a>
+      <a href="#process" class="nav-link" id="nav-process">Process</a>
+      <a href="#contact" class="nav-link nav-link--cta" id="nav-contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ═══ SECTION 1: HERO ═══ -->
+  <section id="hero" class="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-grid-lines" aria-hidden="true"></div>
+    <div class="hero-content">
+      <div class="hero-label reveal-up">Cinematic AI Commercial Studio</div>
+      <h1 class="hero-title reveal-up" data-delay="1">VOID</h1>
+      <p class="hero-sub reveal-up" data-delay="2">We craft cinematic worlds, commercial visuals,<br>and luxury brand experiences through AI.</p>
+    </div>
+    <div class="hero-scroll-indicator" aria-hidden="true">
+      <span class="scroll-line"></span>
+    </div>
+    <div class="hero-meta">
+      <span class="hero-meta-item reveal-up" data-delay="3">EST. 2024</span>
+      <span class="hero-meta-item reveal-up" data-delay="4">AI CINEMA &mdash; BRAND WORLDS</span>
+    </div>
+  </section>
+
+  <!-- ═══ SECTION 2: SHOWCASE GALLERY ═══ -->
+  <section id="work" class="showcase">
+    <div class="section-header">
+      <span class="section-label reveal-up">Selected Work</span>
+      <div class="section-line"></div>
+      <span class="section-count reveal-up">04 Projects</span>
+    </div>
+
+    <div class="showcase-grid">
+      <a href="#contact" class="showcase-item showcase-item--large reveal-img" id="showcase-meridian">
+        <div class="showcase-img-wrap">
+          <img src="assets/showcase-automotive.png" alt="Meridian automotive campaign" loading="lazy">
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-cat">Automotive Campaign</span>
+          <h3 class="showcase-title">MERIDIAN</h3>
+        </div>
+        <span class="showcase-index">01</span>
+      </a>
+
+      <a href="#contact" class="showcase-item reveal-img" id="showcase-noir">
+        <div class="showcase-img-wrap">
+          <img src="assets/showcase-fragrance.png" alt="Noir luxury fragrance" loading="lazy">
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-cat">Luxury Fragrance</span>
+          <h3 class="showcase-title">NOIR</h3>
+        </div>
+        <span class="showcase-index">02</span>
+      </a>
+
+      <a href="#contact" class="showcase-item reveal-img" id="showcase-architect">
+        <div class="showcase-img-wrap">
+          <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=800&q=80" alt="Architect spatial narrative" loading="lazy">
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-cat">Spatial Narrative</span>
+          <h3 class="showcase-title">ARCHITECT</h3>
+        </div>
+        <span class="showcase-index">03</span>
+      </a>
+
+      <a href="#contact" class="showcase-item showcase-item--wide reveal-img" id="showcase-eclipse">
+        <div class="showcase-img-wrap">
+          <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=1200&q=80" alt="Eclipse fashion editorial" loading="lazy">
+        </div>
+        <div class="showcase-info">
+          <span class="showcase-cat">Fashion Editorial</span>
+          <h3 class="showcase-title">ECLIPSE</h3>
+        </div>
+        <span class="showcase-index">04</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══ SECTION 3: MOTION REEL ═══ -->
+  <section id="reel" class="reel">
+    <div class="section-header">
+      <span class="section-label reveal-up">Motion Reel</span>
+      <div class="section-line"></div>
+      <span class="section-count reveal-up">2024</span>
+    </div>
+
+    <div class="reel-frame reveal-img">
+      <div class="reel-cinema">
+        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1400&q=80" alt="VOID motion reel" loading="lazy">
+        <div class="reel-overlay"></div>
+        <button class="reel-play" id="reel-play" aria-label="Play reel">
+          <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+            <circle cx="30" cy="30" r="29" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+            <polygon points="24,18 24,42 44,30" fill="white"/>
+          </svg>
+        </button>
+        <div class="reel-timecode">02:47</div>
+        <div class="reel-label">VOID REEL — 2024</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SECTION 4: CREATIVE SYSTEMS ═══ -->
+  <section id="systems" class="systems">
+    <div class="section-header">
+      <span class="section-label reveal-up">Creative Systems</span>
+      <div class="section-line"></div>
+    </div>
+    <p class="systems-intro reveal-up">The architecture behind our visual language.</p>
+
+    <div class="systems-grid">
+      <div class="system-card reveal-up" id="system-cinematics">
+        <span class="system-index">01</span>
+        <h3 class="system-title">AI Cinematics</h3>
+        <p class="system-desc">Photorealistic motion generated through neural rendering and cinematic direction.</p>
+        <div class="system-line"></div>
+      </div>
+
+      <div class="system-card reveal-up" id="system-campaigns">
+        <span class="system-index">02</span>
+        <h3 class="system-title">Product Campaigns</h3>
+        <p class="system-desc">Commercial visuals that elevate brand perception beyond conventional photography.</p>
+        <div class="system-line"></div>
+      </div>
+
+      <div class="system-card reveal-up" id="system-worlds">
+        <span class="system-index">03</span>
+        <h3 class="system-title">Brand Worlds</h3>
+        <p class="system-desc">Immersive digital environments crafted for luxury experiences and spatial narratives.</p>
+        <div class="system-line"></div>
+      </div>
+
+      <div class="system-card reveal-up" id="system-motion">
+        <span class="system-index">04</span>
+        <h3 class="system-title">Motion Design</h3>
+        <p class="system-desc">Kinetic typography, abstract visual systems, and fluid motion identity.</p>
+        <div class="system-line"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SECTION 5: CASE STUDIES ═══ -->
+  <section id="cases" class="cases">
+    <div class="section-header">
+      <span class="section-label reveal-up">Case Studies</span>
+      <div class="section-line"></div>
+    </div>
+
+    <article class="case reveal-up" id="case-phantom">
+      <div class="case-image reveal-img">
+        <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1000&q=80" alt="Phantom Series automotive campaign" loading="lazy">
+      </div>
+      <div class="case-content">
+        <span class="case-cat">Automotive · AI Cinema</span>
+        <h2 class="case-title">PHANTOM<br>SERIES</h2>
+        <p class="case-desc">A cinematic exploration of form and movement. We crafted a visual language that merges automotive precision with ethereal atmospherics — produced entirely through AI generation and neural compositing.</p>
+        <a href="#contact" class="case-cta">View Project <span class="arrow">&rarr;</span></a>
+      </div>
+    </article>
+
+    <article class="case case--reverse reveal-up" id="case-obsidian">
+      <div class="case-image reveal-img">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1000&q=80" alt="Obsidian luxury brand world" loading="lazy">
+      </div>
+      <div class="case-content">
+        <span class="case-cat">Luxury · Brand World</span>
+        <h2 class="case-title">OBSIDIAN</h2>
+        <p class="case-desc">Crafting a digital universe for a luxury watch brand. Every surface, every reflection, every particle of light was designed to evoke the weight and precision of mechanical mastery.</p>
+        <a href="#contact" class="case-cta">View Project <span class="arrow">&rarr;</span></a>
+      </div>
+    </article>
+  </section>
+
+  <!-- ═══ SECTION 6: PROCESS ═══ -->
+  <section id="process" class="process-section">
+    <div class="section-header">
+      <span class="section-label reveal-up">Process</span>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="process-grid">
+      <div class="process-step reveal-up" id="process-vision">
+        <div class="process-num">01</div>
+        <div class="process-connector"></div>
+        <h3 class="process-title">VISION</h3>
+        <p class="process-desc">Understanding the emotional core of your brand and the visual ambition that drives it.</p>
+      </div>
+
+      <div class="process-step reveal-up" id="process-concept">
+        <div class="process-num">02</div>
+        <div class="process-connector"></div>
+        <h3 class="process-title">CONCEPT</h3>
+        <p class="process-desc">Translating vision into visual systems, mood architectures, and narrative frameworks.</p>
+      </div>
+
+      <div class="process-step reveal-up" id="process-creation">
+        <div class="process-num">03</div>
+        <div class="process-connector"></div>
+        <h3 class="process-title">CREATION</h3>
+        <p class="process-desc">Rendering cinematic worlds through AI, neural compositing, and meticulous art direction.</p>
+      </div>
+
+      <div class="process-step reveal-up" id="process-delivery">
+        <div class="process-num">04</div>
+        <div class="process-connector"></div>
+        <h3 class="process-title">DELIVERY</h3>
+        <p class="process-desc">Final production, color grading, and asset delivery — ready for any medium or scale.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SECTION 7: PREMIUM CTA ═══ -->
+  <section id="contact" class="cta-section">
+    <div class="cta-glow" aria-hidden="true"></div>
+    <div class="cta-content">
+      <span class="cta-label reveal-up">Ready to begin?</span>
+      <h2 class="cta-title">
+        <span class="reveal-up">Let's create something</span>
+        <span class="cta-title--accent reveal-up" data-delay="1">extraordinary.</span>
+      </h2>
+      <a href="mailto:studio@void.ai" class="cta-button reveal-up" data-delay="2" id="cta-button">
+        <span>Begin a conversation</span>
+        <span class="cta-button-glow"></span>
+      </a>
+      <span class="cta-email reveal-up" data-delay="3">studio@void.ai</span>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo">VOID</span>
+      <span class="footer-copy">&copy; 2024 VOID Studio. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="https://instagram.com" target="_blank" rel="noopener" class="footer-link">Instagram</a>
+        <a href="https://behance.net" target="_blank" rel="noopener" class="footer-link">Behance</a>
+        <a href="https://vimeo.com" target="_blank" rel="noopener" class="footer-link">Vimeo</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
